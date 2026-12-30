@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T09:40:37Z",
+  "generated_at": "2026-12-30T09:26:30Z",
   "cloudmock_version": "",
-  "source_sha": "346e5a469d3091588d3e40995062202eebe74aa4",
+  "source_sha": "5b585e0454e294fd281514e90238d0f44f697189",
   "total_ops": 226,
   "passed": 180,
   "failed": 46,
